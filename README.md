@@ -3,7 +3,7 @@
 **Research internship, third year of the Bachelor in Physics.**
 Mizaan Katchera · supervised by Jonathan Belletête · Laboratoire de Physique Théorique et Modélisation (LPTM), CY Cergy Paris Université · May to June 2023
 
-[Report (PDF, English)](report/report.pdf) · [Original report and slides (French)](original-fr)
+[Report (PDF)](report/report.pdf)
 
 The Heisenberg XXZ chain is a ring of quantum spins that interact with their nearest neighbours. The Bethe Ansatz solves it by writing the eigenstates as a superposition of plane waves.
 
@@ -13,13 +13,13 @@ The Heisenberg XXZ chain is a ring of quantum spins that interact with their nea
 2. The energy of the state with all spins up.
 3. The one-particle sector (one spin down) and its excitation energy, Δ − cos p.
 4. The two-particle sector: scattering between the two particles and the Bethe equations.
-5. A small numerical example with L = 4 and Δ = 1/2, solved in Python. The program is shown in the appendix.
+5. A small numerical example with L = 4 and Δ = 1/2, solved in Python. The program is in [`special_case.py`](special_case.py).
 
 ## Files
 
 | Path | Content |
 |---|---|
-| `report/report.pdf` | Full report in English |
-| `original-fr/` | Original report and defence slides, in French |
+| `report/report.pdf` | Full report |
+| `special_case.py` | Program of the numerical example |
 
-The original French files are in [`original-fr/`](original-fr). The text and the code comments were translated in 2026 and the work itself is unchanged.
+Translated from French in 2026. The work itself is unchanged.
