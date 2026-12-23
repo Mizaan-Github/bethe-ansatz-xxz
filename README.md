@@ -1,3 +1,5 @@
+![Illustration: a chain of quantum spins](assets/banner.jpg)
+
 # Bethe Ansatz for the XXZ spin chain
 
 **Research internship, third year of the Bachelor in Physics.**
@@ -26,6 +28,8 @@ exp(i p1 L) = - (1 + exp(iK) - 2Δ exp(i p1)) / (1 + exp(iK) - 2Δ exp(i(K - p1)
 For L = 4, Δ = 1/2 and n = 1, it gives one excitation energy, 0.5, and not the six values of the report. The six energies of the two-particle sector come from all four values of n: -0.686, 0.5 (three times), 1 and 2.186.
 
 [`verification/`](verification) solves the corrected equation and compares it with an exact diagonalisation. Both give the same energies for L = 4 and L = 8. The report itself is left as submitted.
+
+![The energies from the Bethe equations match the exact ones for every momentum](assets/bethe.png)
 
 ## Files
 
